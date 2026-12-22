@@ -1,0 +1,15 @@
+file 'D:/RajFiles/TRAPEZIUM AI PROJECT/outputs/demo/screenshots/01_home.png'
+duration 5.0
+file 'D:/RajFiles/TRAPEZIUM AI PROJECT/outputs/demo/screenshots/02_run.png'
+duration 5.0
+file 'D:/RajFiles/TRAPEZIUM AI PROJECT/outputs/demo/screenshots/03_review.png'
+duration 5.0
+file 'D:/RajFiles/TRAPEZIUM AI PROJECT/outputs/demo/screenshots/04_assets.png'
+duration 5.0
+file 'D:/RajFiles/TRAPEZIUM AI PROJECT/outputs/demo/screenshots/05_spend.png'
+duration 5.0
+file 'D:/RajFiles/TRAPEZIUM AI PROJECT/outputs/demo/screenshots/06_history.png'
+duration 5.0
+file 'D:/RajFiles/TRAPEZIUM AI PROJECT/outputs/demo/screenshots/07_demo.png'
+duration 5.0
+file 'D:/RajFiles/TRAPEZIUM AI PROJECT/outputs/demo/screenshots/07_demo.png'

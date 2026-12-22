@@ -1,0 +1,34 @@
+business_profile_path: "config/business.yaml"
+budget_cap_inr: 0
+hitl_mode: "manual"   # "manual" | "auto"
+
+llm:
+  provider: "gemini"
+  model: "gemini-2.0-flash"
+  offline_fallback:
+    provider: "ollama"
+    model: "llama3.2:3b"
+
+image_gen:
+  primary: "pollinations"          # free, keyless, FLUX-quality
+  secondary: "huggingface_sd3"     # free HF token (HF_TOKEN in .env), stable-diffusion-3-medium
+  fallback: "local_pillow"         # offline-guaranteed branded templates
+
+audio:
+  tts_provider: "edge-tts"
+  tts_voice: "en-IN-NeerjaNeural"
+  bg_music: "procedural_synth"
+
+video:
+  resolution: "1080x1920"
+  duration_sec_range: [15, 25]
+
+retries:
+  max_attempts: 3
+  backoff_seconds: [1, 2, 4]
+
+backend:
+  host: "127.0.0.1"
+  port: 8000
+
+db_path: "backend/runs.sqlite3"

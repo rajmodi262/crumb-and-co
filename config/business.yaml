@@ -1,0 +1,45 @@
+name: "Crumb & Co."
+category: "Home-based artisan eggless bakery"
+location: "Pune, Maharashtra, India"
+
+products:
+  - name: "Custom eggless celebration cakes"
+    size: "500g–2kg"
+    price_range: "₹650–₹2400"
+  - name: "Cookie jars"
+    variant: "assorted"
+    price_range: "₹399–₹699"
+  - name: "Dessert gifting boxes"
+    contents: "brownies + cookies + mini jars"
+    price_range: "₹899–₹1499"
+
+target_customers:
+  primary: "Young professionals (24–35) in Pune ordering for birthdays/small celebrations"
+  secondary: "Families ordering festive/kids' treats"
+  tertiary: "Corporate gifting buyers (Diwali/New Year hampers)"
+
+tone: "Warm, homely, indulgent, trustworthy, a little playful. No hard-sell language."
+
+commercial_goal: >
+  Drive WhatsApp/Instagram DM orders; grow repeat customers ahead of the
+  festive season (Diwali is the target seasonal peak).
+
+brand_colors:
+  - "#7B4B2A"  # cocoa brown
+  - "#F4E7D8"  # cream
+  - "#E8A87C"  # caramel
+  - "#FFFFFF"  # white
+
+brand_fonts:
+  headings: "Fraunces"
+  body: "Inter"
+  note: "Both free/open-source via Google Fonts, self-hosted .woff2 in-repo"
+
+brand_voice_rules:
+  - >
+    Never use exaggerated superlatives ("world's best") — use specific,
+    provable claims ("baked fresh same-day", "no eggs, no compromise on taste").
+  - >
+    Always give a clear next action (DM to order / link in bio / WhatsApp number).
+  - >
+    Keep captions 40–90 words, 1 emoji max per sentence, no more than 3 hashtags on-image.

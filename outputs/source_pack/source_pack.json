@@ -1,0 +1,31 @@
+{
+  "website_copy": "Hello Pune, we're Crumb & Co. 🍰 A home-based bakery with one simple promise: 100% eggless desserts that taste like pure celebration. Custom cakes, cookie jars, and gifting boxes — all baked fresh same-day in our kitchen and delivered to your door. This is day one of something sweet. DM us to order your first cake. #CrumbAndCo #PuneBakery #EgglessBaking",
+  "bio": "🍰 Eggless bakery in Pune | Baked fresh same-day | DM to order 📱",
+  "offers": [
+    {
+      "name": "Custom Celebration Cake (1kg)",
+      "price_inr": 1200,
+      "description": "Eggless, your choice of flavour"
+    },
+    {
+      "name": "Assorted Cookie Jar",
+      "price_inr": 399,
+      "description": "Mix of butter and chocolate chip cookies"
+    },
+    {
+      "name": "Dessert Gifting Box",
+      "price_inr": 899,
+      "description": "Brownies, cookies, and mini jars"
+    }
+  ],
+  "sample_captions": [
+    "Fresh from our oven to your doorstep 🎂 Order via DM. #PuneBakery"
+  ],
+  "business_facts": {
+    "observed": [
+      "Home-based eggless bakery in Pune",
+      "Orders via WhatsApp/DM"
+    ],
+    "notes": "Synthetic content — parse fallback used."
+  }
+}

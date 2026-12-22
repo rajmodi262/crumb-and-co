@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.next/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+!.env.example
+*.log
+.coverage
+*.err
+.claude/
+.mcp.json
+logs/
+backend/runs.sqlite3*
+outputs/deliverables.zip
+Intern Task*.docx
+scratch/
+memory/

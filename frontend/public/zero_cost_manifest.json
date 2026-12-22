@@ -1,0 +1,89 @@
+{
+  "title": "Zero Cost Manifest — Crumb & Co. Content Pipeline",
+  "total_spend_inr": 0.0,
+  "policy": "budget_cap_inr = 0, no exceptions, no code path can spend money",
+  "tools": [
+    {
+      "name": "Gemini API (google-generativeai)",
+      "source": "pip: google-generativeai",
+      "auth_required": true,
+      "auth_type": "API key (free tier, no billing account)",
+      "justification": "Free tier with generous quota, no billing account attached, $0 cost"
+    },
+    {
+      "name": "Ollama (local LLM)",
+      "source": "local binary: ollama",
+      "auth_required": false,
+      "auth_type": "none",
+      "justification": "Runs locally on CPU, completely free, no network needed"
+    },
+    {
+      "name": "Offline Template Engine",
+      "source": "built-in (tools/llm_client.py)",
+      "auth_required": false,
+      "auth_type": "none",
+      "justification": "Deterministic template responses, zero network, zero cost"
+    },
+    {
+      "name": "Pollinations.ai",
+      "source": "free API: image.pollinations.ai",
+      "auth_required": false,
+      "auth_type": "none (keyless)",
+      "justification": "Free image generation API, no account or API key required"
+    },
+    {
+      "name": "Pillow (local image gen)",
+      "source": "pip: Pillow",
+      "auth_required": false,
+      "auth_type": "none",
+      "justification": "Open-source Python imaging library, runs locally"
+    },
+    {
+      "name": "edge-tts",
+      "source": "pip: edge-tts",
+      "auth_required": false,
+      "auth_type": "none",
+      "justification": "Free text-to-speech using Microsoft Edge's TTS service, no API key"
+    },
+    {
+      "name": "FFmpeg",
+      "source": "local binary: ffmpeg",
+      "auth_required": false,
+      "auth_type": "none",
+      "justification": "Open-source multimedia framework, runs locally"
+    },
+    {
+      "name": "Procedural Audio Synthesizer",
+      "source": "built-in (tools/audio_gen.py + numpy math)",
+      "auth_required": false,
+      "auth_type": "none",
+      "justification": "Pure math-based audio synthesis, zero copyright, zero cost"
+    },
+    {
+      "name": "FastAPI",
+      "source": "pip: fastapi",
+      "auth_required": false,
+      "auth_type": "none",
+      "justification": "Open-source Python web framework"
+    },
+    {
+      "name": "SQLite",
+      "source": "Python stdlib: sqlite3",
+      "auth_required": false,
+      "auth_type": "none",
+      "justification": "Built into Python standard library, zero install"
+    },
+    {
+      "name": "Next.js",
+      "source": "npm: next",
+      "auth_required": false,
+      "auth_type": "none",
+      "justification": "Open-source React framework"
+    }
+  ],
+  "verification": {
+    "spend_log_total": 0.0,
+    "all_tools_free": true,
+    "no_billing_account_required": false
+  }
+}

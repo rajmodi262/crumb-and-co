@@ -1,0 +1,1775 @@
+timestamp,tool,purpose,cost_inr,running_total_inr
+2026-07-17T09:26:24.721456+00:00,local_pillow,image_gen_offline: Test frame 0 for video,0.00,0.00
+2026-07-17T09:26:24.769401+00:00,local_pillow,image_gen_offline: Test frame 1 for video,0.00,0.00
+2026-07-17T09:26:24.817623+00:00,local_pillow,image_gen_offline: Test frame 2 for video,0.00,0.00
+2026-07-17T09:26:25.034425+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-17T09:26:26.743307+00:00,video_assembler,video: test_video.mp4,0.00,0.00
+2026-07-17T09:29:01.103456+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-17T09:29:01.118540+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-17T09:29:05.263715+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-17T09:29:05.277168+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-17T09:29:05.303068+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-17T09:29:09.444726+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-17T09:29:09.455827+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-17T09:29:13.543217+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-17T09:29:13.569515+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-17T09:29:13.585617+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-17T09:29:17.714606+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:29:17.738498+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:29:18.857354+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-17T09:29:19.103322+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:29:23.287222+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:29:23.303142+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:29:24.356100+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-17T09:29:24.698769+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:29:28.873631+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:29:28.883262+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:29:30.172762+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-17T09:29:34.246663+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-17T09:29:38.620232+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-17T09:29:41.671528+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-17T09:29:43.583309+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-17T09:29:43.966255+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-17T09:29:44.174074+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-17T09:29:58.826997+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-17T09:29:58.854757+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-17T09:30:03.079570+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:30:03.087629+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:30:04.727235+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-17T09:30:05.040439+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:30:09.190518+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:30:09.206703+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:30:10.372594+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-17T09:30:10.546997+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:30:14.724419+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:30:14.734083+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:30:15.902864+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-17T09:30:19.963114+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-17T09:30:28.819229+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-17T09:30:29.903202+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-17T09:30:31.245731+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-17T09:30:31.655648+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-17T09:30:31.911970+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-17T09:30:46.049732+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-17T09:30:46.058224+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-17T09:30:50.211240+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:30:50.220880+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:30:51.393438+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-17T09:30:51.722933+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:30:51.794097+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:30:55.959981+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:30:55.986294+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:30:56.016739+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:00.192508+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:31:00.208324+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:00.226179+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:00.257570+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:00.708264+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:04.857637+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:31:04.873560+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:05.000976+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:09.194967+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:31:09.217094+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:09.357406+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:09.490681+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:09.547849+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:13.722917+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:31:13.739708+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:13.770124+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:17.916020+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:31:17.929621+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:17.929621+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:17.998056+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:18.028799+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:31:19.100021+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-17T09:32:54.401099+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-17T09:32:54.432930+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-17T09:32:58.624075+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-17T09:32:58.635797+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-17T09:32:58.650731+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-17T09:33:02.776343+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-17T09:33:02.809002+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-17T09:33:06.985203+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-17T09:33:07.009678+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-17T09:33:07.030559+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-17T09:33:11.193661+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:33:11.211699+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:33:12.521655+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-17T09:33:12.789569+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:33:16.962932+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:33:16.991407+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:33:17.820775+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-17T09:33:18.097719+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:33:22.233345+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:33:22.257312+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:33:23.252180+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-17T09:33:29.570741+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-17T09:33:34.994482+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-17T09:33:36.386256+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-17T09:33:41.994765+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-17T09:33:42.453942+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-17T09:33:42.773359+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-17T09:34:00.276819+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-17T09:34:00.305057+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-17T09:34:04.476894+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:34:04.496394+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:34:05.529638+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-17T09:34:05.795142+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:34:09.912454+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:34:09.936370+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:34:12.235797+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-17T09:34:12.443561+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:34:16.561550+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:34:16.573302+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:34:17.517865+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-17T09:34:21.458779+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-17T09:34:26.312949+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-17T09:34:29.581886+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-17T09:34:35.178833+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-17T09:34:36.034652+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-17T09:34:36.361320+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-17T09:35:09.028780+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-17T09:35:09.059904+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:13.230214+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:35:13.298827+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:14.329134+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-17T09:35:14.840658+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:14.908387+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:19.069693+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:35:19.101587+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:19.133384+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:23.354399+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:35:23.401612+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:23.417383+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:23.465693+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:23.716675+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:27.850717+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:35:27.871298+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:27.982765+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:32.151673+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:35:32.201140+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:32.305810+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:32.361916+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:32.423950+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:36.580596+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:35:36.599975+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:36.631507+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:40.745983+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:35:40.783667+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:40.806479+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:41.042665+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:41.139766+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:35:43.625266+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-17T09:46:01.217759+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-17T09:46:01.280375+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-17T09:46:05.626539+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-17T09:46:05.658246+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-17T09:46:05.689885+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-17T09:46:09.872983+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-17T09:46:09.904055+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-17T09:46:14.034232+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-17T09:46:14.113746+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-17T09:46:14.145406+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-17T09:46:18.247144+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:46:18.278624+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:46:19.401388+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-17T09:46:19.857551+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:46:24.008116+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:46:24.041455+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:46:24.842495+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-17T09:46:25.092101+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:46:29.241673+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:46:29.259294+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:46:30.008594+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-17T09:46:34.295840+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-17T09:46:46.425245+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-17T09:46:47.378747+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-17T09:46:48.625314+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-17T09:46:48.984763+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-17T09:46:49.525516+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-17T09:47:02.894186+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-17T09:47:02.922664+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:07.027197+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:47:07.036189+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:07.840174+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-17T09:47:08.207798+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:12.387994+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:47:12.424250+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:13.296096+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-17T09:47:13.565908+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:17.727829+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:47:17.743155+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:18.607101+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-17T09:47:22.584219+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-17T09:47:29.475546+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-17T09:47:30.483966+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-17T09:47:31.666969+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-17T09:47:32.022209+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-17T09:47:32.258282+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-17T09:47:46.200975+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-17T09:47:46.229532+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:50.366657+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:47:50.387558+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:51.414103+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-17T09:47:51.638814+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:51.707801+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:55.857598+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:47:55.866078+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:55.875320+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:59.953032+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:47:59.965755+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:59.976448+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:47:59.992497+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:00.135693+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:04.478466+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:48:04.494773+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:04.578965+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:08.713460+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:48:08.724125+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:08.806336+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:08.868582+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:08.928539+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:13.060380+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:48:13.105827+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:13.275687+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:17.414684+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:48:17.424887+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:17.434890+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:17.515561+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:17.566855+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:48:18.834562+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-17T09:51:59.560330+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-17T09:51:59.584906+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-17T09:52:03.730829+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-17T09:52:03.768580+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-17T09:52:03.883642+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-17T09:52:08.029180+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-17T09:52:08.043176+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-17T09:52:12.151426+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-17T09:52:12.164276+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-17T09:52:12.176278+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-17T09:52:16.271743+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:52:16.310739+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:52:17.126821+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-17T09:52:17.349158+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:52:21.498510+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:52:21.518890+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:52:22.339661+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-17T09:52:22.577388+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:52:26.724653+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:52:26.754528+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:52:27.614043+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-17T09:52:31.672681+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-17T09:52:42.529557+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-17T09:52:43.685534+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-17T09:52:45.103565+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-17T09:52:45.417778+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-17T09:52:45.766688+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-17T09:52:58.682389+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-17T09:52:58.702670+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:02.857926+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:53:02.895496+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:03.716979+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-17T09:53:03.962315+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:08.086444+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:53:08.102608+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:10.025303+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-17T09:53:10.209320+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:14.364439+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:53:14.383920+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:15.262624+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-17T09:53:19.270920+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-17T09:53:29.416687+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-17T09:53:30.909566+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-17T09:53:32.179601+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-17T09:53:32.616226+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-17T09:53:32.887543+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-17T09:53:46.359477+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-17T09:53:46.390714+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:50.489719+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:53:50.518453+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:51.368945+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-17T09:53:51.602621+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:51.663820+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:55.755183+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:53:55.764441+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:55.774351+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:59.876636+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T09:53:59.890156+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:59.900837+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:53:59.914762+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:54:00.018840+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:54:00.071180+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:54:00.110511+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:54:00.190379+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:54:00.227981+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T09:54:01.941477+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-17T13:46:41.031451+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-17T13:46:41.227481+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-17T13:46:45.397292+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-17T13:46:45.430432+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-17T13:46:45.457489+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-17T13:46:49.613643+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-17T13:46:49.641521+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-17T13:46:53.783418+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-17T13:46:53.808789+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-17T13:46:53.837003+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-17T13:46:57.984557+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T13:46:58.014998+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T13:47:05.917558+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-17T13:47:06.413865+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T13:47:10.552726+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T13:47:10.588256+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T13:47:48.937833+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-17T13:47:49.333866+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T13:47:53.429473+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T13:47:53.452470+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T13:48:34.270134+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-17T13:49:21.420895+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-17T13:50:06.757767+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-17T13:50:46.541792+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-17T13:50:47.847011+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-17T13:50:48.238052+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-17T13:50:48.800226+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-17T13:50:56.728643+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-17T13:50:56.751219+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-17T13:51:00.894033+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T13:51:00.920909+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T14:06:04.627436+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-17T14:06:04.665645+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-17T14:06:08.937523+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-17T14:06:08.963063+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-17T14:06:08.992130+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-17T14:06:13.123938+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-17T14:06:13.161968+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-17T14:06:17.263194+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-17T14:06:17.291887+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-17T14:06:17.334217+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-17T14:06:21.465320+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T14:06:21.491921+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T14:06:29.220908+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-17T14:06:29.794277+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T14:06:33.976472+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T14:06:34.012062+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T14:07:11.159146+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-17T14:07:11.827779+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T14:07:16.027728+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T14:07:16.067882+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T14:08:00.335649+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-17T14:08:45.359603+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-17T14:09:27.974270+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-17T14:10:13.932590+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-17T14:10:15.461833+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-17T14:10:16.349320+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-17T14:10:19.696763+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-17T14:10:36.567963+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-17T14:10:36.588512+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-17T14:10:40.724272+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T14:10:40.757270+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T14:10:57.951986+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-17T14:10:58.445283+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T14:11:02.606439+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T14:11:02.734945+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T14:11:44.717071+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-17T14:11:45.062834+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T14:11:49.221599+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T14:11:49.251428+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T14:12:30.225408+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-17T14:13:15.709306+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-17T14:13:59.349729+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-17T14:14:00.814648+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-17T14:14:02.297498+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-17T14:14:03.185633+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-17T14:14:03.684456+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-17T14:14:19.899017+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-17T14:14:19.920267+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:24.089405+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T14:14:24.274019+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:42.008466+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-17T14:14:42.520001+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:42.573497+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:46.683718+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T14:14:46.724764+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:46.763432+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:50.898293+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-17T14:14:50.934755+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:50.969623+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:51.003525+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:51.124499+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:51.174440+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:51.229188+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:51.319894+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:51.373782+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-17T14:14:54.967137+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-18T09:42:11.594456+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-18T09:42:11.645067+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-18T09:42:15.831088+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T09:42:15.866102+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T09:42:15.906099+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-18T09:42:20.017620+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-18T09:42:20.065699+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-18T09:42:24.189465+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T09:42:24.229674+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T09:42:24.270674+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-18T09:42:28.379991+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T09:42:28.404370+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T09:42:30.716743+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T09:42:31.179132+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T09:42:35.387679+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T09:42:35.488534+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T09:43:15.701427+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T09:43:16.034579+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T09:43:20.125113+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T09:43:20.156114+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T09:44:01.296014+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-18T09:44:46.414225+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-18T09:45:34.417494+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-18T09:46:19.050911+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T09:46:21.133783+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-18T09:46:22.287532+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T09:46:26.651354+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T12:43:36.794415+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T12:43:36.819413+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T12:43:40.975990+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T12:43:40.996935+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T12:43:43.192964+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-18T12:43:43.542812+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T12:43:47.830551+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T12:43:47.866914+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T12:44:28.625655+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-18T12:44:28.915449+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T12:44:33.051979+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T12:44:33.071454+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T12:45:16.054812+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-18T12:46:03.064104+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-18T12:46:48.236449+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-18T12:46:49.591323+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T12:46:50.953552+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-18T12:46:51.872093+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T12:46:55.847526+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T12:47:10.562609+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T12:47:10.629686+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:14.913582+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T12:47:14.934447+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:29.573285+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-18T12:47:29.985532+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:30.046676+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:34.203016+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T12:47:34.316429+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:34.350894+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:38.482913+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T12:47:38.515183+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:38.544961+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:38.572230+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:38.703631+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:38.728282+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:38.759111+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:38.853258+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:38.902624+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T12:47:42.354747+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-18T13:03:25.399458+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-18T13:03:25.448052+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-18T13:03:29.651048+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T13:03:29.684148+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T13:03:29.714348+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-18T13:03:33.869880+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-18T13:03:33.923520+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-18T13:03:38.063851+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T13:03:38.105741+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T13:03:38.136875+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-18T13:03:42.260115+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T13:03:42.300372+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T13:03:51.852722+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T13:03:52.379720+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T13:03:56.564582+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T13:03:56.606092+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T13:04:38.547033+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T13:04:39.034914+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T13:04:43.185662+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T13:04:43.297923+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T13:05:21.200538+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-18T13:06:03.497293+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-18T13:06:45.071106+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-18T13:07:28.687539+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T13:07:30.086260+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-18T13:07:31.027292+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T13:07:35.520668+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T13:07:50.972968+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T13:07:50.997676+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T13:07:55.130492+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T13:07:55.155264+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T13:08:14.365709+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-18T13:08:14.675670+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T13:08:18.861165+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T13:08:18.895216+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T13:08:59.711882+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-18T13:09:00.070863+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T13:09:04.186099+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T13:09:04.214839+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T13:09:47.262971+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-18T13:10:33.815096+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-18T13:11:17.277721+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-18T13:11:18.676997+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T13:11:20.235520+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-18T13:11:20.874322+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T13:11:21.219247+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T13:11:36.629680+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T13:11:36.791027+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T13:11:40.902685+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T13:11:40.939269+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T13:11:59.524270+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-18T13:11:59.872559+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T13:11:59.957585+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T13:12:04.084375+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T13:12:04.249627+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T13:12:04.290202+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T13:12:08.418621+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T13:12:08.446620+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T13:12:08.475751+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T13:12:08.530501+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T13:12:08.703564+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T13:12:08.757663+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T13:12:08.806207+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T13:12:08.915974+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T13:12:08.967992+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T13:12:12.537243+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-18T14:36:02.645450+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-18T14:36:02.714213+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-18T14:36:06.897274+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T14:36:06.943186+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T14:36:07.004183+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-18T14:36:11.202310+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-18T14:36:11.243826+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-18T14:36:15.536728+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T14:36:15.577239+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T14:36:15.607816+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-18T14:36:19.756194+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:36:19.814627+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:36:40.099963+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T14:36:40.500975+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:36:44.701206+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:36:44.749255+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:37:20.858825+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T14:37:21.321347+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:37:25.470729+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:37:25.543474+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:38:07.430923+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-18T14:38:51.874992+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-18T14:39:37.264929+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-18T14:40:23.678509+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T14:40:25.298890+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-18T14:40:26.083154+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T14:40:28.456540+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T14:40:49.727585+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T14:40:49.747089+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T14:40:53.907792+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:40:53.941891+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:41:11.435404+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-18T14:41:11.851810+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:41:16.002011+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:41:16.025128+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:41:52.412332+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-18T14:41:53.031649+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:41:57.205843+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:41:57.240868+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:42:37.902483+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-18T14:43:21.577887+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-18T14:44:07.194187+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-18T14:44:08.679889+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T14:44:10.221128+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-18T14:44:11.436619+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T14:44:12.178668+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T14:44:32.543259+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T14:44:32.568449+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T14:44:36.766348+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:44:36.832835+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:44:50.243311+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-18T14:44:50.770624+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:44:50.872956+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:44:55.098770+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:44:55.162846+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:44:55.198735+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:44:59.413031+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:44:59.476607+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:44:59.546176+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:44:59.618698+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:44:59.779523+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:44:59.856463+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:45:00.132756+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:45:00.231753+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:45:00.276880+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:45:04.614560+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-18T14:47:24.395595+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-18T14:47:24.449742+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-18T14:47:28.631264+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T14:47:28.658616+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T14:47:28.694445+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-18T14:47:32.865663+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-18T14:47:32.904467+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-18T14:47:37.062748+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T14:47:37.100168+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T14:47:37.128871+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-18T14:47:41.323036+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:47:41.373442+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:47:54.431319+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T14:47:54.956289+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:47:59.123006+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:47:59.165143+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:48:40.354887+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T14:48:41.111323+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:48:45.293071+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:48:45.355231+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:49:13.784242+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-18T14:49:13.832585+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-18T14:49:18.008498+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T14:49:18.035761+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T14:49:18.078739+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-18T14:49:22.224507+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-18T14:49:22.256407+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-18T14:49:25.691699+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-18T14:49:26.548724+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T14:49:26.582531+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T14:49:26.617438+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-18T14:49:30.776780+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:49:30.803165+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:50:11.714785+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-18T14:50:23.141348+00:00,local_pillow,image_gen_fallback: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T14:50:23.426654+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:50:27.630096+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:50:27.662576+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:50:55.730667+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-18T14:51:19.826151+00:00,local_pillow,image_gen_fallback: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T14:51:20.122736+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:51:24.364241+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:51:24.434798+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:51:35.545975+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T14:51:37.915170+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-18T14:51:38.943892+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T14:51:39.395512+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T14:51:56.616295+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T14:51:56.649328+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T14:52:00.845298+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:52:00.893157+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:52:17.533028+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-18T14:52:53.213705+00:00,local_pillow,image_gen_fallback: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-18T14:52:53.629660+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:52:57.805514+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:52:57.842675+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:53:01.325137+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-18T14:53:43.966407+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-18T14:53:51.767423+00:00,local_pillow,image_gen_fallback: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-18T14:53:51.925347+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:53:56.114354+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:53:56.157156+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:54:29.611116+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T14:54:31.268852+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-18T14:54:32.568369+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T14:54:32.944456+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T14:54:48.681484+00:00,local_pillow,image_gen_fallback: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-18T14:54:49.946207+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T14:54:49.992888+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T14:54:54.187394+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:54:54.211391+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:55:18.385611+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-18T14:56:00.295887+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-18T14:56:00.841549+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:56:05.018374+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:56:05.054630+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:56:14.497065+00:00,local_pillow,image_gen_fallback: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-18T14:56:18.811201+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T14:56:20.507713+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-18T14:56:21.811097+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T14:56:22.087488+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T14:56:39.722422+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T14:56:39.752719+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T14:56:43.984618+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:56:44.032832+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:56:45.666155+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-18T14:56:46.146516+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:56:50.327522+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:56:50.362554+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:28.419456+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-18T14:57:29.227630+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:29.302634+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:33.493342+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:57:33.539649+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:33.588584+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:37.741279+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:57:37.770702+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:37.805205+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:37.848565+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:37.983918+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:38.013642+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:38.048818+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:38.136744+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:38.212472+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:41.428608+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-18T14:57:46.621984+00:00,local_pillow,image_gen_fallback: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-18T14:58:14.021396+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-18T14:58:58.743918+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-18T14:59:00.570856+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T14:59:02.449899+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-18T14:59:03.662513+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T14:59:03.851120+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T14:59:19.483805+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T14:59:19.511330+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:23.778349+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:59:23.824594+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:43.438375+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-18T14:59:44.101155+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:44.186627+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:48.380688+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:59:48.426499+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:48.472897+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:52.657653+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T14:59:52.691372+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:52.734734+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:52.786289+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:52.944950+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:52.984014+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:53.032524+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:53.135752+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:53.202509+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T14:59:56.413250+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-18T16:23:40.318187+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T16:24:24.037913+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T16:25:09.603191+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-18T16:25:53.932526+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-18T16:26:48.649397+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-18T16:26:48.687575+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-18T16:26:52.862632+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T16:26:52.962040+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T16:26:53.016599+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-18T16:26:57.200391+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-18T16:26:57.243599+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-18T16:27:01.399313+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T16:27:01.449318+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T16:27:01.505029+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-18T16:27:05.671393+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:27:05.703336+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:27:24.714356+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T16:27:25.107519+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:27:29.284141+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:27:29.324147+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:28:08.598091+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T16:28:09.313049+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:28:13.516116+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:28:13.574372+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:28:53.762954+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-18T16:29:39.023023+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-18T16:30:25.827169+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-18T16:31:06.360104+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-18T16:31:06.420903+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-18T16:31:10.269708+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T16:31:10.826765+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T16:31:10.861149+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T16:31:10.899600+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-18T16:31:12.166355+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-18T16:31:13.587235+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T16:31:15.206209+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-18T16:31:15.252613+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-18T16:31:19.022052+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T16:31:19.550320+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T16:31:19.595914+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T16:31:19.635645+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-18T16:31:23.813152+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:31:23.860804+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:31:56.128636+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T16:31:56.768914+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:32:01.124873+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:32:01.168984+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:32:39.372997+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T16:32:40.371166+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:32:44.715709+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:32:44.800829+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:33:24.773212+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-18T16:34:09.733544+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-18T16:34:54.938119+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-18T16:35:39.212029+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T16:35:41.161474+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-18T16:35:42.740425+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T16:35:43.665882+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T16:35:51.332441+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T16:35:51.361625+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T16:35:55.611653+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:35:55.693047+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:36:24.099069+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-18T16:36:24.877794+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:36:29.129381+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:36:29.218073+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:37:08.916463+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-18T16:37:09.855506+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:37:14.158808+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:37:14.200885+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:37:54.121411+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-18T16:38:39.359052+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-18T16:39:23.808494+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-18T16:39:26.011739+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T16:39:28.029891+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-18T16:39:29.794992+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T16:39:30.384172+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T16:39:36.944991+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T16:39:36.976191+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T16:39:41.389523+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:39:41.464500+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:13.414362+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-18T16:40:14.119628+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:14.210806+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:18.419561+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:40:18.483422+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:18.578270+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:23.001234+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:40:23.064414+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:23.132682+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:23.207954+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:23.525935+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:23.567918+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:23.645522+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:23.906943+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:23.955894+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:40:27.911684+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-18T16:45:10.592575+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-18T16:45:10.640807+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-18T16:45:14.859712+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T16:45:14.900210+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T16:45:14.941858+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-18T16:45:19.156277+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-18T16:45:19.228948+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-18T16:45:23.475657+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T16:45:23.539081+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T16:45:23.805261+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-18T16:45:28.390774+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:45:28.496555+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:45:29.991781+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T16:45:30.452055+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:45:34.772384+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:45:34.821033+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:46:15.563316+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T16:46:15.904230+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:46:20.061458+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:46:20.095189+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:46:29.624505+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-18T16:46:29.657384+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-18T16:46:33.851428+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T16:46:33.894775+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T16:46:33.934877+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-18T16:46:38.280314+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-18T16:46:38.323618+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-18T16:46:42.472411+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T16:46:42.516615+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T16:46:42.569988+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-18T16:46:46.783556+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:46:46.838035+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:47:00.475158+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-18T16:47:39.517466+00:00,local_pillow,image_gen_fallback: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T16:47:39.686098+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:47:43.872426+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:47:43.937402+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:47:45.933138+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-18T16:48:30.564242+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-18T16:48:37.695140+00:00,local_pillow,image_gen_fallback: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T16:48:38.066552+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:48:42.245306+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:48:42.288030+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:49:14.823269+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T16:49:16.271855+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-18T16:49:17.245747+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T16:49:17.770108+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T16:49:34.588862+00:00,local_pillow,image_gen_fallback: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-18T16:49:35.874353+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T16:49:35.895354+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T16:49:40.085075+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:49:40.133066+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:50:00.590042+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-18T16:50:34.988571+00:00,local_pillow,image_gen_fallback: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-18T16:50:35.175169+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:50:39.354390+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:50:39.394276+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:50:45.380627+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-18T16:51:30.058124+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-18T16:51:30.645862+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:51:34.855866+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:51:34.907949+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:51:42.040457+00:00,local_pillow,image_gen_fallback: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T16:51:43.313041+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-18T16:51:44.455893+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T16:51:44.707648+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T16:52:01.511432+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T16:52:01.542438+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T16:52:05.709144+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:52:05.750242+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:52:15.272583+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-18T16:52:57.942211+00:00,local_pillow,image_gen_fallback: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-18T16:52:58.174836+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:53:00.382256+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-18T16:53:02.342348+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:53:02.388440+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:53:45.110087+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-18T16:53:46.740744+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T16:53:48.291834+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-18T16:53:49.203633+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T16:53:49.434380+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T16:53:57.368451+00:00,local_pillow,image_gen_fallback: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-18T16:53:57.534521+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:54:01.781160+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:54:01.846354+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:54:07.086095+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T16:54:07.115630+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T16:54:11.266697+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:54:11.310862+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:54:33.184161+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-18T16:55:18.541751+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-18T16:55:19.031426+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:55:19.091602+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:55:23.231695+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:55:23.269886+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:55:23.311417+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:55:27.484303+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:55:27.520059+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:55:27.561524+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:55:27.606442+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:55:27.733971+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:55:27.798406+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:55:27.859751+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:55:27.974965+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:55:28.035970+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:55:29.677464+00:00,local_pillow,image_gen_fallback: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-18T16:55:31.063867+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-18T16:56:00.935360+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-18T16:56:03.265045+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-18T16:56:03.306009+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-18T16:56:07.510709+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T16:56:07.553187+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T16:56:07.603958+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-18T16:56:11.817137+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-18T16:56:11.879885+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-18T16:56:16.271437+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T16:56:16.323103+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T16:56:16.377295+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-18T16:56:20.544554+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:56:20.598910+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:56:46.163145+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T16:56:47.826209+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-18T16:56:49.189476+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T16:56:49.459481+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T16:57:10.721110+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T16:57:10.758150+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:14.229967+00:00,local_pillow,image_gen_fallback: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T16:57:14.426309+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:14.929499+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:57:14.971159+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:18.565069+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:57:18.654691+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:31.841828+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-18T16:57:32.617523+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:32.737494+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:36.898201+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:57:36.942413+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:36.998830+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:41.213007+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:57:41.243671+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:41.281554+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:41.313703+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:41.434609+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:41.473014+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:41.526923+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:41.648024+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:41.719368+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T16:57:44.914804+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-18T16:58:15.101808+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T16:58:15.820419+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:58:20.000850+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:58:20.024890+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:58:41.411017+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-18T16:58:41.462184+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-18T16:58:45.734276+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T16:58:46.011582+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T16:58:46.072464+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-18T16:58:50.256148+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-18T16:58:50.316585+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-18T16:58:54.531382+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T16:58:54.574378+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T16:58:54.608386+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-18T16:58:58.823324+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:58:58.871903+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T16:59:00.575459+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-18T16:59:46.622159+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-18T16:59:52.986324+00:00,local_pillow,image_gen_fallback: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T16:59:53.176394+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T16:59:57.353483+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T16:59:57.396155+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T17:00:38.126130+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-18T17:00:49.539752+00:00,local_pillow,image_gen_fallback: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T17:00:49.699148+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T17:00:53.861989+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T17:00:53.974982+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T17:01:22.373786+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T17:01:24.604515+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-18T17:01:26.348743+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T17:01:27.265528+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T17:01:44.802344+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T17:01:44.888553+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T17:01:46.674440+00:00,local_pillow,image_gen_fallback: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-18T17:01:49.018480+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T17:01:49.060404+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T17:02:06.589411+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-18T17:04:06.200666+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-07-18T17:04:06.259273+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-18T17:04:10.546474+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T17:04:10.586651+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-18T17:04:10.634783+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-18T17:04:15.027330+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-18T17:04:15.083680+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-18T17:04:19.260193+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T17:04:19.304799+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-18T17:04:19.346334+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-18T17:04:23.456694+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T17:04:23.515443+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T17:04:27.112824+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-18T17:04:27.976599+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T17:04:32.175403+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T17:04:32.225778+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T17:05:11.826723+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-18T17:05:12.519576+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T17:05:16.703843+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T17:05:16.774952+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T17:05:55.948795+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-18T17:06:42.412518+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-18T17:07:26.705171+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-18T17:08:10.801519+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T17:08:12.865856+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-18T17:08:14.037407+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T17:08:20.664226+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T17:08:38.389202+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T17:08:38.427750+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T17:08:42.563148+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T17:08:42.615205+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T17:08:55.993329+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-18T17:08:56.654749+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T17:09:01.131816+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T17:09:01.175374+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T17:09:42.136535+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-18T17:09:42.936972+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T17:09:47.088076+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T17:09:47.125798+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T17:10:25.781905+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-18T17:11:11.900591+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-18T17:11:56.242261+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-18T17:11:58.203806+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-18T17:12:00.151952+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-18T17:12:01.276127+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-18T17:12:01.823430+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-18T17:12:19.047524+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-18T17:12:19.083464+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:23.245530+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T17:12:23.302087+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:40.437686+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-18T17:12:40.807063+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:40.888093+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:45.239350+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T17:12:45.289341+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:45.324348+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:49.482564+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-18T17:12:49.525595+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:49.584244+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:49.635990+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:49.793996+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:49.861522+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:49.914554+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:50.158747+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:50.218657+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-18T17:12:53.235520+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-19T19:06:05.111647+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-19T19:06:28.177637+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-19T19:06:28.210516+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-19T19:06:28.252844+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-19T19:06:32.446139+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-19T19:06:32.469892+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-19T19:06:36.664255+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-19T19:06:36.682410+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-19T19:06:36.717162+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-19T19:06:40.852544+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:06:40.879850+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:06:42.687054+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-19T19:06:43.086391+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-19T19:06:47.272272+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:06:47.307054+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:07:29.884023+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-19T19:07:30.095883+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-19T19:07:34.281461+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:07:34.329309+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:08:12.821878+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-19T19:08:57.970312+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-19T19:09:42.670101+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-19T19:10:27.400572+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-19T19:10:30.440907+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-19T19:10:30.959526+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-19T19:10:34.750885+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-19T19:10:44.497165+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-19T19:10:44.548524+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-19T19:10:48.749949+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:10:48.770004+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:11:13.260219+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-19T19:11:13.507006+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-19T19:11:17.684950+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:11:17.703609+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:12:02.068553+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-19T19:12:02.332810+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-19T19:12:06.524656+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:12:06.567576+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:12:42.703451+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-19T19:17:58.843927+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-19T19:18:11.319323+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-19T19:18:11.364366+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-19T19:18:11.392867+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-19T19:18:15.589261+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-19T19:18:15.627405+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-19T19:18:19.816884+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-19T19:18:19.870250+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-19T19:18:19.937220+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-19T19:18:24.181243+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:18:24.277781+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:18:25.979857+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-19T19:18:26.854981+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-19T19:18:31.085256+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:18:31.161328+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:19:13.301525+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-19T19:19:14.172952+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-19T19:19:18.387782+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:19:18.459750+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:19:56.225845+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-19T19:20:40.863374+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-19T19:21:26.334333+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-19T19:22:14.699419+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-19T19:22:17.938310+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-19T19:22:18.830099+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-19T19:22:21.589617+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-19T19:22:36.808319+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-19T19:22:36.839526+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-19T19:22:41.020603+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:22:41.060822+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:22:55.912234+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-19T19:22:56.717380+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-19T19:23:00.903744+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:23:00.943209+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:23:41.082688+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-19T19:23:41.452961+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-19T19:23:45.657127+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:23:45.690291+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:24:26.105747+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-19T19:25:11.347210+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-19T19:25:56.275431+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-19T19:25:58.124474+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-19T19:26:00.962994+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-19T19:26:01.907626+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-19T19:26:02.211357+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-19T19:26:17.155487+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-19T19:26:17.183114+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:21.367017+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:26:21.404243+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:41.306910+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-19T19:26:41.879997+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:41.969428+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:46.151198+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:26:46.188820+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:46.230572+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:50.396770+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-19T19:26:50.435768+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:50.476413+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:50.524305+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:50.760450+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:50.934824+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:50.976438+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:51.083719+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:51.183785+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-19T19:26:55.302755+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-20T03:56:52.393226+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-20T03:57:20.426396+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-20T03:57:20.435108+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-07-20T03:57:20.445946+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-20T03:57:24.592522+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-20T03:57:24.602995+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-20T03:57:28.744456+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T03:57:28.760613+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T03:57:28.776878+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-20T03:57:32.879560+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T03:57:32.888834+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T03:57:34.552294+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-20T03:57:34.840767+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T03:57:39.020103+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T03:57:39.044720+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T03:58:19.712334+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-20T03:58:19.927367+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T03:58:24.096260+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T03:58:24.113332+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T03:59:04.361275+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-20T03:59:49.814822+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-20T04:00:34.243716+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-20T04:01:16.552224+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T04:01:17.843579+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-20T04:01:18.225911+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T04:01:22.514995+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T04:01:29.405650+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T04:01:29.445612+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T04:01:33.741126+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:01:33.750544+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:01:59.991130+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-20T04:02:00.346627+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:02:04.476347+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:02:04.506724+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:02:44.479761+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-20T04:02:44.715955+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:02:48.863393+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:02:48.881909+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:03:25.599055+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-20T04:04:09.947855+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-20T04:04:54.743618+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-20T04:04:55.765877+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T04:04:58.466788+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-20T04:04:58.847108+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T04:04:59.097978+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T04:05:06.382712+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T04:05:06.397413+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:10.588317+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:05:10.611074+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:41.640260+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-20T04:05:41.862000+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:41.929566+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:46.081988+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:05:46.099316+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:46.119415+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:50.281134+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:05:50.291856+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:50.302478+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:50.320689+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:50.424066+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:50.480310+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:50.548259+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:50.717810+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:50.781486+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:05:53.593423+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-20T04:18:27.840650+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-20T04:18:27.880239+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-20T04:18:33.899501+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-20T04:18:33.912030+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-20T04:18:38.064184+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T04:18:38.085364+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T04:18:38.108597+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-20T04:18:42.322894+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:18:42.354477+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:18:43.622250+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-20T04:18:43.850999+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:18:48.015963+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:18:48.060368+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:19:28.971197+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-20T04:19:29.266879+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:19:33.457938+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:19:33.483239+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:20:13.785307+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-20T04:20:58.624545+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-20T04:21:44.037875+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-20T04:22:28.860207+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T04:22:32.852485+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-20T04:22:33.241849+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T04:22:36.975198+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T04:22:44.285020+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T04:22:44.322806+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T04:22:48.567478+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:22:48.581359+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:23:14.080275+00:00,pollinations_ai,image_gen: Celebration moment featuring their pastries.. Rust,0.00,0.00
+2026-07-20T04:23:14.392601+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:23:18.557791+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:23:18.572876+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:23:59.277025+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-20T04:23:59.517928+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:24:03.677798+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:24:03.689634+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:24:43.898575+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-20T04:25:29.872952+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-20T04:26:13.850199+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-20T04:26:14.914020+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T04:26:18.947720+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-20T04:26:19.341060+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T04:26:19.555449+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T04:26:27.175428+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T04:26:27.204767+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T04:26:31.359263+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:26:31.370345+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:26:58.910962+00:00,pollinations_ai,image_gen: Cozy lifestyle scene of a dessert box on a coffee ,0.00,0.00
+2026-07-20T04:26:59.254156+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:26:59.305036+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:03.496632+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:27:03.530881+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:03.572861+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:07.759065+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:27:07.787173+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:07.824583+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:07.897706+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:08.018593+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:08.082774+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:12.210834+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:27:12.229892+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:12.243316+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:16.370820+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:27:16.420275+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:16.547004+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:16.615031+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:16.720311+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:16.769529+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:27:19.471083+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-20T04:29:52.242556+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-20T04:29:52.269517+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-20T04:30:19.445886+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-20T04:30:19.460509+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-20T04:30:23.605121+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T04:30:23.616192+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T04:30:23.627014+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-20T04:30:27.813736+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:30:27.885282+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:30:30.944795+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-20T04:30:31.161083+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:30:35.314197+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:30:35.335919+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:31:14.237627+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-20T04:31:14.517498+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:31:18.696703+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:31:18.720909+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:31:59.261167+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-20T04:32:44.314298+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-20T04:33:29.505403+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-20T04:34:14.101645+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T04:34:15.451464+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-20T04:34:15.791142+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T04:34:16.076121+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T04:34:23.762025+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T04:34:23.787466+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T04:34:27.966155+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:34:27.979896+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:34:59.174777+00:00,pollinations_ai,image_gen: Celebration moment featuring their pastries.. Edit,0.00,0.00
+2026-07-20T04:34:59.388152+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:35:03.532041+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:35:03.547853+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:35:45.189862+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-20T04:35:45.383525+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:35:49.549511+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:35:49.560227+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:36:29.347919+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-20T04:37:14.486110+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-20T04:38:00.249978+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-20T04:38:01.335126+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T04:38:02.672686+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-20T04:38:03.047140+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T04:38:03.283338+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T04:38:10.726790+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T04:38:10.752006+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T04:38:14.881739+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:38:14.892441+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:38:44.398884+00:00,pollinations_ai,image_gen: Cozy lifestyle scene of a dessert box on a coffee ,0.00,0.00
+2026-07-20T04:38:44.590304+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T04:38:44.638057+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:38:48.811829+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:38:48.822185+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:38:48.834836+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:38:52.958938+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:38:52.989407+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:38:53.028300+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:38:53.073691+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:38:53.219768+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:38:53.268178+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:38:57.401041+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:38:57.411952+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:38:57.423798+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:39:01.584649+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T04:39:01.620995+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T04:39:01.657108+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:39:01.741815+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:39:01.883969+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:39:01.936350+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T04:39:03.582640+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-20T05:09:11.819478+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-20T05:09:11.836156+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-20T05:09:18.196483+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-20T05:09:18.207964+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-20T05:09:22.289331+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T05:09:22.304507+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T05:09:22.316892+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-20T05:09:26.402988+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:09:26.414377+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:09:28.661808+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-20T05:09:28.887408+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:09:32.986345+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:09:33.011058+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:10:14.401422+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-20T05:10:14.643794+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:10:18.799521+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:10:18.807518+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:10:58.682682+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-20T05:11:43.188887+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-20T05:12:28.313029+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-20T05:13:13.114416+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T05:13:14.404266+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-20T05:13:14.800497+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T05:13:16.917548+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T05:13:24.814999+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T05:13:24.840593+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T05:13:28.976532+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:13:29.002657+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:13:58.225616+00:00,pollinations_ai,image_gen: Celebration moment featuring their tea.. Editorial,0.00,0.00
+2026-07-20T05:13:58.459890+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:14:02.590978+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:14:02.605505+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:14:43.394466+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-20T05:14:43.642755+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:14:47.834994+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:14:47.891165+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:15:28.249203+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-20T05:16:13.305200+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-20T05:16:58.745078+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-20T05:16:59.670719+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T05:17:01.086541+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-20T05:17:01.437259+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T05:17:01.766231+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T05:17:09.366470+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T05:17:09.390489+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T05:17:13.503249+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:17:13.522159+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:17:43.267310+00:00,pollinations_ai,image_gen: Cozy lifestyle scene of a dessert box on a coffee ,0.00,0.00
+2026-07-20T05:17:43.487728+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:17:43.555794+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:17:47.653367+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:17:47.662505+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:17:47.679273+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:17:51.767439+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:17:51.786159+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:17:51.803608+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:17:51.823736+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:17:51.957147+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:17:52.018818+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:17:56.142316+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:17:56.150836+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:17:56.167429+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:18:00.252517+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:18:00.263586+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:18:00.272385+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:18:00.294681+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:18:00.365913+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:18:00.417026+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:18:01.758068+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-20T05:21:49.689722+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-20T05:21:49.752403+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-20T05:21:55.585120+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-20T05:21:55.607797+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-20T05:21:59.717582+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T05:21:59.728518+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T05:21:59.739894+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-20T05:22:03.819897+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:22:03.839035+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:22:07.123672+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-20T05:22:07.364395+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:22:11.476601+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:22:11.516801+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:22:50.134671+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-20T05:22:50.358638+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:22:54.482867+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:22:54.500408+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:23:36.660905+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-20T05:24:21.179738+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-20T05:25:05.735122+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-20T05:25:50.166967+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T05:25:51.416119+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-20T05:25:51.749559+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T05:25:51.991080+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T05:25:59.012943+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T05:25:59.047119+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T05:26:03.153978+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:26:03.167949+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:26:35.752620+00:00,pollinations_ai,image_gen: Celebration moment featuring their tea.. Minimal p,0.00,0.00
+2026-07-20T05:26:35.964441+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:26:40.063223+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:26:40.088220+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:27:20.548961+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-20T05:27:20.777976+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:27:24.922609+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:27:24.935133+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:28:06.004862+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-20T05:28:52.023594+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-20T05:29:35.296387+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-20T05:29:36.141075+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T05:29:37.475103+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-20T05:29:37.900294+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T05:29:38.161166+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T05:29:45.200533+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T05:29:45.227194+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T05:29:49.366648+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:29:49.398104+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:24.309132+00:00,pollinations_ai,image_gen: Cozy lifestyle scene of a dessert box on a coffee ,0.00,0.00
+2026-07-20T05:30:24.517713+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:24.601348+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:28.729278+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:30:28.759559+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:28.792685+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:32.913948+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:30:32.921797+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:32.938398+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:32.955054+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:33.051425+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:33.114151+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:37.237270+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:30:37.253317+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:37.268428+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:41.352074+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:30:41.376937+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:41.402391+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:41.435307+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:41.560420+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:41.618638+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T05:30:43.192967+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-20T05:44:35.909933+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-20T05:44:35.968646+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-20T05:44:45.892278+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-20T05:44:45.943795+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-20T05:44:50.104213+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T05:44:50.131924+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T05:44:50.156957+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-20T05:44:54.427069+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:44:54.481992+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:44:56.326215+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-20T05:44:57.038359+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:45:01.252794+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:45:01.293088+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:45:40.988748+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-20T05:45:41.499293+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:45:45.672640+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:45:45.698372+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:46:26.598347+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-20T05:47:14.600804+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-20T05:47:57.309809+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-20T05:48:41.896331+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T05:48:45.102813+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-20T05:48:45.944641+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T05:48:48.861574+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T05:49:04.637519+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T05:49:04.662174+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T05:49:08.815052+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:49:08.834552+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:49:26.386002+00:00,pollinations_ai,"image_gen: Editorial food photograph, chocolate cake on a sta",0.00,0.00
+2026-07-20T05:50:01.104139+00:00,local_pillow,image_gen_fallback: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-20T05:50:01.271041+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:50:05.438616+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:50:05.481704+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:50:13.166005+00:00,pollinations_ai,"image_gen: Editorial food photograph, chocolate cake on a sta",0.00,0.00
+2026-07-20T05:50:56.005642+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-20T05:50:56.490193+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:51:00.678674+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:51:00.704336+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:51:41.221122+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-20T05:52:26.202453+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-20T05:53:11.282342+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-20T05:53:12.681981+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T05:53:16.022212+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-20T05:53:16.871830+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T05:53:19.703710+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T05:54:42.494219+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-20T05:54:42.549090+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-20T05:54:48.376153+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-20T05:54:48.400073+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-20T05:54:52.489561+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T05:54:52.498027+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T05:54:52.506236+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-20T05:54:56.612956+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:54:56.626632+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:54:58.828840+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-20T05:54:59.080588+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:55:03.262600+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:55:03.285576+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:55:43.892505+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-20T05:55:44.183737+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:55:48.332693+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:55:48.374064+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:56:29.073604+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-20T05:57:14.084050+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-20T05:57:58.771450+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-20T05:58:44.399067+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T05:58:46.222607+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-20T05:58:47.002752+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T05:58:47.757930+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T05:59:02.165143+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T05:59:02.192333+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T05:59:06.346573+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:59:06.510208+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T05:59:28.869886+00:00,pollinations_ai,image_gen: Celebration moment featuring their tea.. low angle,0.00,0.00
+2026-07-20T05:59:29.259938+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T05:59:33.431753+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T05:59:33.473588+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T06:00:19.470671+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-20T06:00:19.952325+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T06:00:24.138555+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T06:00:24.181020+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T06:01:12.922700+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-20T06:02:05.169812+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-20T06:02:51.251461+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-20T06:02:52.776203+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T06:02:54.501653+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-20T06:02:55.192121+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T06:02:55.778201+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T06:03:09.863870+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T06:03:09.899987+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:14.136193+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T06:03:14.184382+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:37.471486+00:00,pollinations_ai,image_gen: Cozy lifestyle scene of a dessert box on a coffee ,0.00,0.00
+2026-07-20T06:03:37.914921+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:37.979375+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:42.131314+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T06:03:42.170354+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:42.216983+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:46.373634+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T06:03:46.419968+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:46.466176+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:46.527183+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:46.680794+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:46.735877+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:50.895678+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T06:03:50.932969+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:50.981033+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:55.148570+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T06:03:55.203809+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:55.241804+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:55.300077+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:55.413925+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:55.486084+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T06:03:58.584495+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-07-20T09:05:26.980367+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-07-20T09:05:27.067115+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-07-20T09:05:46.039102+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-07-20T09:05:46.234547+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-07-20T09:05:50.641046+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T09:05:50.716045+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-07-20T09:05:50.790621+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-07-20T09:05:55.004626+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T09:05:55.067127+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T09:06:30.520308+00:00,pollinations_ai,image_gen: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-07-20T09:06:31.925318+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T09:06:36.475945+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T09:06:36.550589+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T09:07:19.052353+00:00,pollinations_ai,image_gen: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-07-20T09:07:20.219741+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T09:07:24.521317+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T09:07:24.614299+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T09:08:00.983872+00:00,pollinations_ai,image_gen: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-07-20T09:08:40.552349+00:00,pollinations_ai,image_gen: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-07-20T09:09:22.502814+00:00,pollinations_ai,image_gen: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-07-20T09:10:00.546565+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T09:10:03.693696+00:00,edge_tts,voiceover: Ever wondered what goes into a same-day fresh cake,0.00,0.00
+2026-07-20T09:10:06.269592+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T09:10:07.238056+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T09:11:01.655887+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T09:11:01.712136+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T09:11:05.939508+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T09:11:06.010411+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T09:11:26.347342+00:00,pollinations_ai,image_gen: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-07-20T09:11:27.616756+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T09:11:32.477110+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T09:11:32.538198+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T09:12:08.839423+00:00,pollinations_ai,image_gen: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-07-20T09:12:10.416814+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T09:12:14.685938+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T09:12:14.764531+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T09:12:52.968950+00:00,pollinations_ai,image_gen: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-07-20T09:13:34.781596+00:00,pollinations_ai,image_gen: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-07-20T09:14:14.525327+00:00,pollinations_ai,image_gen: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-07-20T09:14:17.782236+00:00,pollinations_ai,image_gen: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-07-20T09:14:23.697662+00:00,edge_tts,"voiceover: Diwali gifting, but make it delicious. Welcome to ",0.00,0.00
+2026-07-20T09:14:25.977823+00:00,procedural_synth,background_music,0.00,0.00
+2026-07-20T09:14:26.727406+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-07-20T09:15:21.117255+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-07-20T09:15:21.176256+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:25.384325+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T09:15:25.456659+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:35.633607+00:00,pollinations_ai,image_gen: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-07-20T09:15:37.083996+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:37.157560+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:41.335599+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T09:15:41.408358+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:41.501111+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:45.896576+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T09:15:45.967295+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:46.053728+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:46.153371+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:46.483698+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:46.575214+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:46.676786+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:50.995721+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T09:15:51.060464+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:51.144219+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:55.356243+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-07-20T09:15:55.426560+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:55.497721+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:55.675716+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T09:15:55.748258+00:00,QAAgent,agent_execution,0.00,0.00
+2026-07-20T09:16:02.415567+00:00,PackagingAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:22.643930+00:00,offline_template,ResearchAgent_generation,0.00,0.00
+2026-12-22T22:29:22.699932+00:00,ResearchAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:22.803264+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-12-22T22:29:22.829899+00:00,offline_template,AnalystAgent_generation,0.00,0.00
+2026-12-22T22:29:22.868487+00:00,AnalystAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:22.951586+00:00,offline_template,StrategistAgent_generation,0.00,0.00
+2026-12-22T22:29:22.969741+00:00,StrategistAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:23.055690+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-12-22T22:29:23.087127+00:00,offline_template,PlannerAgent_generation,0.00,0.00
+2026-12-22T22:29:23.112700+00:00,PlannerAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:23.164090+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-12-22T22:29:23.185538+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:23.562566+00:00,local_pillow,image_gen_offline: Hero shot of a glossy eggless chocolate truffle ca,0.00,0.00
+2026-12-22T22:29:23.661834+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:23.747143+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-12-22T22:29:23.771005+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:23.929503+00:00,local_pillow,image_gen_offline: Overhead flat lay of an open glass cookie jar tipp,0.00,0.00
+2026-12-22T22:29:24.048491+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:24.146523+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-12-22T22:29:24.182615+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:24.402604+00:00,local_pillow,image_gen_offline: Dramatic opening shot: a baker's hands-free scene ,0.00,0.00
+2026-12-22T22:29:24.638273+00:00,local_pillow,image_gen_offline: Macro process shot: silky chocolate batter folding,0.00,0.00
+2026-12-22T22:29:24.875635+00:00,local_pillow,image_gen_offline: Extreme close-up: a knife pulling through a fresh ,0.00,0.00
+2026-12-22T22:29:25.074892+00:00,local_pillow,image_gen_offline: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-12-22T22:29:25.246594+00:00,silent_placeholder,voiceover_offline,0.00,0.00
+2026-12-22T22:29:25.673825+00:00,procedural_synth,background_music,0.00,0.00
+2026-12-22T22:29:25.709171+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-12-22T22:29:31.435240+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-12-22T22:29:31.462215+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:31.524839+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-12-22T22:29:31.556719+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:31.660528+00:00,local_pillow,image_gen_offline: A custom celebration cake with silky cream frostin,0.00,0.00
+2026-12-22T22:29:31.756299+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:31.853236+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-12-22T22:29:31.891886+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:32.022778+00:00,local_pillow,image_gen_offline: Still-life of honest baking ingredients — a bowl o,0.00,0.00
+2026-12-22T22:29:32.137917+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:32.197502+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-12-22T22:29:32.220728+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:32.346541+00:00,local_pillow,image_gen_offline: Dramatic opening shot: a beautifully wrapped desse,0.00,0.00
+2026-12-22T22:29:32.562201+00:00,local_pillow,image_gen_offline: The gifting box lid lifting open to reveal fudgy b,0.00,0.00
+2026-12-22T22:29:32.839168+00:00,local_pillow,image_gen_offline: Extreme close-up: a hand-tied ribbon bow on kraft ,0.00,0.00
+2026-12-22T22:29:33.083282+00:00,local_pillow,image_gen_offline: Elegant closing tableau: the finished dessert cent,0.00,0.00
+2026-12-22T22:29:33.399534+00:00,silent_placeholder,voiceover_offline,0.00,0.00
+2026-12-22T22:29:33.820126+00:00,procedural_synth,background_music,0.00,0.00
+2026-12-22T22:29:33.892008+00:00,audio_mixer,mix_voiceover_and_music,0.00,0.00
+2026-12-22T22:29:38.493887+00:00,video_assembler,video: video.mp4,0.00,0.00
+2026-12-22T22:29:38.514668+00:00,VideoAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:38.569319+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-12-22T22:29:38.592487+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:38.691815+00:00,local_pillow,image_gen_offline: An opened luxury dessert gifting box with fudgy br,0.00,0.00
+2026-12-22T22:29:38.772420+00:00,VisualAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:38.853541+00:00,QAAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:38.892375+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-12-22T22:29:38.912145+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:38.944493+00:00,QAAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:38.985612+00:00,offline_template,CopywriterAgent_generation,0.00,0.00
+2026-12-22T22:29:39.007654+00:00,CopywriterAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:39.036122+00:00,QAAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:39.078373+00:00,QAAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:39.297156+00:00,QAAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:39.333527+00:00,QAAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:39.371039+00:00,QAAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:39.468496+00:00,QAAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:39.524783+00:00,QAAgent,agent_execution,0.00,0.00
+2026-12-22T22:29:40.904030+00:00,PackagingAgent,agent_execution,0.00,0.00

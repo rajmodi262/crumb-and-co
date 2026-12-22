@@ -1,0 +1,1 @@
+Hello Pune, we're Crumb & Co. 🍰 A home-based bakery with one simple promise: 100% eggless desserts that taste like pure celebration. Custom cakes, cookie jars, and gifting boxes — all baked fresh same-day in our kitchen and delivered to your door. This is day one of something sweet. DM us to order your first cake. #CrumbAndCo #PuneBakery #EgglessBaking
