@@ -10,6 +10,12 @@
 
 One click gives five posts and two videos, with three points where a person can approve or reject the work.
 
+> **Good to know**
+> - Without a Gemini key or Ollama, the texts come from fixed templates, so the plan and captions are the same in each run.
+> - The free picture service now refuses some requests. The app then draws simple shapes instead. The sample files in `outputs/` were made offline.
+> - The checker looks for forbidden phrases and formats. It does not check facts such as prices.
+> - With FFmpeg 9 the films can end up as one still picture.
+
 | The Kitchen: watch the agents work | The Display Case: the finished week |
 |---|---|
 | ![Kitchen](docs/images/02-run.jpg) | ![Display Case](docs/images/04-assets.jpg) |
@@ -44,7 +50,7 @@ erDiagram
 
 ## 🔄 Fresh Content Every Trigger
 
-Every "Fire the Ovens" click produces **completely new** imagery:
+Every "Fire the Ovens" click produces **new pictures** (the texts change only with a language model):
 - Image seeds are salted with the `run_id` (Pollinations, HF, and offline Pillow tiers alike)
 - Each run draws one of **five art-direction packs** (golden editorial / moody luxury / festive lights / pastel studio / farmhouse) hashed from the run_id
 - Asset URLs carry a `?v=<run_id>` cache-buster — without it browsers keep showing the previous run's cached images (the files live at fixed paths)
